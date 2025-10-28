@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTTP dan HTTPS</title>
+  <link rel="stylesheet" href="style-umum.css">
+</head>
+<body>
+  <header>
+    <h1>Definisi dan Cara Kerja HTTP dan HTTPS</h1>
+    <img src="asset/http-header.jpg" alt="Ilustrasi HTTP HTTPS" class="header-img">
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="internet.html">Internet</a></li>
+        <li><a href="http-https.html" class ="active">HTTP & HTTPS</a></li>
+        <li><a href="domain.html">Domain</a></li>
+        <li><a href="hosting.html">Hosting</a></li>
+        <li><a href="dns.html">DNS</a></li>
+        <li><a href="browser.html">Browser</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="content">
+    <section class="card">
+      <h2>Pengertian HTTP (Hypertext Transfer Protocol)</h2>
+      <p>
+        HTTP adalah protokol komunikasi yang digunakan untuk mengirim dan menerima data (teks, gambar, dokumen web)
+        antara browser (klien) dan server web. HTTP bekerja dengan sistem <b>request–response</b>.
+      </p>
+
+      <h3>Cara Kerja HTTP</h3>
+      <ol>
+        <li>Browser mengirim permintaan HTTP ke server tujuan.</li>
+        <li>Server mengirimkan data (HTML, CSS, gambar, dll).</li>
+        <li>Browser menampilkan hasil ke layar pengguna.</li>
+      </ol>
+      <p><b>Catatan:</b> HTTP tidak mengenkripsi data, sehingga rentan disadap.</p>
+
+      <h2>Pengertian HTTPS (Hypertext Transfer Protocol Secure)</h2>
+      <p>
+        HTTPS adalah versi aman dari HTTP. Huruf “S” berarti <b>Secure</b>, karena menggunakan <b>SSL/TLS</b>
+        untuk mengenkripsi data antara browser dan server.
+      </p>
+
+      <h3>Cara Kerja HTTPS</h3>
+      <ol>
+        <li>Browser meminta koneksi aman melalui port 443.</li>
+        <li>Server mengirim sertifikat SSL untuk verifikasi.</li>
+        <li>Data antara browser dan server dienkripsi dengan kunci rahasia.</li>
+      </ol>
+
+      <h3>Perbandingan HTTP vs HTTPS</h3>
+      <table>
+        <tr>
+          <th>Aspek</th>
+          <th>HTTP</th>
+          <th>HTTPS</th>
+        </tr>
+        <tr>
+          <td>Keamanan</td>
+          <td>Tidak aman (tanpa enkripsi)</td>
+          <td>Aman (data terenkripsi SSL/TLS)</td>
+        </tr>
+        <tr>
+          <td>Port standar</td>
+          <td>80</td>
+          <td>443</td>
+        </tr>
+        <tr>
+          <td>Indikator browser</td>
+          <td>“http://”</td>
+          <td>“https://” + ikon gembok</td>
+        </tr>
+        <tr>
+          <td>Kegunaan</td>
+          <td>Situs umum tanpa data sensitif</td>
+          <td>Situs login, transaksi, data pribadi</td>
+        </tr>
+      </table>
+
+<section class="content">
+  <h2>Diagram: Alur HTTP / HTTPS</h2>
+  <div class="diagram-card" aria-label="Diagram alur http https">
+    <div class="diagram-step">Browser inisiasi request (GET / POST) ke URL</div>
+    <div class="diagram-connector">⬇</div>
+    <div class="diagram-step">Jika HTTPS → TLS handshake (negosiasi enkripsi)</div>
+    <div class="diagram-connector">⬇</div>
+    <div class="diagram-step important">HTTP request dikirim ke web server (method, headers, body)</div>
+    <div class="diagram-connector">⬇</div>
+    <div class="diagram-step">Server memproses & merespons dengan status + resource (HTML/CSS/JS)</div>
+    <div class="diagram-connector">⬇</div>
+    <div class="diagram-step">Browser menerima respon → parsing & rendering</div>
+  </div>
+  <div class="diagram-caption">
+    <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP" target="_blank">MDN – HTTP</a>
+  </div>
+</section>
+
+
+      <h4>Sumber Referensi:</h4>
+      <ul>
+        <li><a href="https://developer.mozilla.org/docs/Web/HTTP">Mozilla Developer Network (MDN)</a></li>
+        <li><a href="https://www.cloudflare.com/learning/ssl/what-is-https/">Cloudflare Learning Center</a></li>
+        <li><a href="https://security.googleblog.com/">Google Security Blog</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Internet Works Project</p>
+  </footer>
+</body>
+</html>

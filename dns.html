@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Definisi dan Cara Kerja DNS</title>
+  <link rel="stylesheet" href="style-umum.css">
+</head>
+<body>
+  <header>
+    <h1>Domain Name System (DNS)</h1>
+    <img src="asset/dns-header.jpg" alt="Header DNS" class="header-img">
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="index.html">Internet</a></li>
+        <li><a href="http.html">HTTP & HTTPS</a></li>
+        <li><a href="domain.html">Domain</a></li>
+        <li><a href="hosting.html">Hosting</a></li>
+        <li><a href="dns.html" class="active">DNS</a></li>
+        <li><a href="browser.html">Browser</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="content">
+    <h2>Definisi dan Cara Kerja DNS</h2>
+
+    <h3>Definisi DNS</h3>
+    <p>
+      <strong>DNS (Domain Name System)</strong> adalah sistem yang berfungsi seperti “buku telepon Internet”.
+      DNS menerjemahkan nama domain (misalnya <em>www.google.com</em>) menjadi alamat IP
+      (misalnya <em>142.250.190.4</em>) yang digunakan komputer untuk saling berkomunikasi.Tanpa DNS, pengguna harus mengingat alamat IP panjang untuk setiap situs web yang ingin dikunjungi.
+      Dengan DNS, kita cukup mengetik nama domain yang mudah diingat.
+    </p>
+
+    <p><strong>Sumber:</strong><br>
+      Cloudflare Learning Center – <em>“What is DNS?”</em><br>
+      <a href="https://www.cloudflare.com/learning/dns/what-is-dns/" target="_blank">
+        https://www.cloudflare.com/learning/dns/what-is-dns/
+      </a>
+    </p>
+
+    <h3>Cara Kerja DNS</h3>
+    <p>Proses kerja DNS disebut <strong>DNS Resolution</strong>, yaitu proses mengubah nama domain menjadi alamat IP. Berikut langkah-langkah sederhananya:</p>
+
+    <ol>
+      <li>Pengguna mengetik alamat situs web (misalnya <em>example.com</em>) di browser.</li>
+      <li>Browser mengirimkan permintaan DNS (<em>DNS Query</em>) ke DNS Resolver (biasanya milik ISP).</li>
+      <li>Resolver menanyakan ke Root Nameserver, yang memberi tahu lokasi TLD Server (misalnya <em>.com</em>).</li>
+      <li>TLD Server kemudian memberikan alamat Authoritative Nameserver dari domain tersebut.</li>
+      <li>Authoritative Nameserver mengembalikan alamat IP sebenarnya ke resolver.</li>
+      <li>Resolver mengirim alamat IP ke browser, lalu browser menggunakan IP itu untuk mengakses server web.</li>
+      <li>Server web merespons dengan data halaman, dan browser menampilkannya kepada pengguna.</li>
+    </ol>
+
+<section class="content">
+  <h2>Diagram: Cara Kerja DNS</h2>
+  <div class="diagram-card" aria-label="Diagram alur DNS">
+    <div class="diagram-step">👤 User (Browser)</div>
+    <div class="diagram-connector">⬇</div>
+    <div class="diagram-step">📡 DNS Resolver (ISP / recursive resolver)</div>
+    <div class="diagram-connector">⬇</div>
+    <div class="diagram-step">🌐 Root Nameserver (menunjuk TLD)</div>
+    <div class="diagram-connector">⬇</div>
+    <div class="diagram-step">🔖 TLD Nameserver (mis. .com, .org)</div>
+    <div class="diagram-connector">⬇</div>
+    <div class="diagram-step important">🏠 Authoritative Nameserver (mengembalikan alamat IP)</div>
+    <div class="diagram-connector">⬇</div>
+    <div class="diagram-step">🔁 Resolver mengembalikan IP ke browser → browser minta konten</div>
+  </div>
+  <div class="diagram-caption">
+    Sumber: Cloudflare Learning Center — <a href="https://www.cloudflare.com/learning/dns/what-is-dns/" target="_blank">What is DNS?</a>
+  </div>
+</section>
+
+
+    <h3>Komponen Utama DNS</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Komponen</th>
+          <th>Fungsi Singkat</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>DNS Resolver</td>
+          <td>Menerima permintaan dari pengguna dan mencari alamat IP.</td>
+        </tr>
+        <tr>
+          <td>Root Nameserver</td>
+          <td>Titik awal yang menunjuk ke server domain tingkat atas (TLD).</td>
+        </tr>
+        <tr>
+          <td>TLD Nameserver</td>
+          <td>Menyimpan informasi domain pada level ekstensi seperti <em>.com</em>, <em>.org</em>, dll.</td>
+        </tr>
+        <tr>
+          <td>Authoritative Nameserver</td>
+          <td>Server terakhir yang menyimpan data asli domain dan alamat IP-nya.</td>
+        </tr>
+      </tbody>
+    </table>
+
+<section class="card">
+  <h3>Sumber Referensi</h3>
+  <ul>
+    <li>
+      <a href="https://www.cloudflare.com/learning/dns/how-dns-works/" target="_blank">
+        Cloudflare Learning Center — “How DNS Works”
+      </a>
+    </li>
+    <li>
+      <a href="https://developer.mozilla.org/en-US/docs/Learn/Understanding_DNS" target="_blank">
+        Mozilla Developer Network (MDN) — “How the Domain Name System (DNS) Works”
+      </a>
+    </li>
+  </ul>
+</section>
+
+<footer>
+  <p>© 2025 Internet Works Project</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Domain</title>
+  <link rel="stylesheet" href="style-umum.css">
+</head>
+<body>
+
+  <header>
+    <h1>Definisi dan Cara Kerja Domain</h1>
+    <img src="asset/domain-header.jpg" alt="Ilustrasi DNS" class="header-img">
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="internet.html">Internet</a></li>
+        <li><a href="http-https.html">HTTP & HTTPS</a></li>
+        <li><a href="domain.html" class="active">Domain</a></li>
+        <li><a href="hosting.html">Hosting</a></li>
+        <li><a href="dns.html">DNS</a></li>
+        <li><a href="browser.html">Browser</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="content">
+    <section class="card">
+      <h2>Definisi Domain</h2>
+      <p>Nama domain adalah alamat unik yang digunakan untuk mengidentifikasi dan mengakses sebuah situs web di Internet, seperti <b>www.google.com</b> atau <b>www.wikipedia.org</b>.</p>
+      <p>Karena alamat IP (misalnya <code>203.0.113.72</code>) sulit diingat oleh manusia, maka nama domain berfungsi sebagai pengganti alamat IP agar lebih mudah diakses.</p>
+      <p><b>Contoh:</b> Jika kamu mengetik <code>example.com</code> di browser, sistem akan menerjemahkannya ke alamat IP server tempat situs tersebut disimpan.</p>
+      <p>Nama domain diatur melalui sistem bernama <b>DNS (Domain Name System)</b> yaitu sebuah database terdistribusi global yang memetakan nama domain ke alamat IP.</p>
+    </section>
+
+    <section class="card">
+      <h2>Cara Kerja Domain</h2>
+      <p>DNS bekerja layaknya “buku telepon Internet” ketika kamu mencari nama seseorang (domain), sistem akan memberi tahu nomor teleponnya (alamat IP) agar komputer bisa berkomunikasi dengan server yang benar.</p>
+
+      <ol>
+        <li>Ketik nama domain di browser, misalnya <b>www.example.com</b>.</li>
+        <li>Browser meminta alamat IP ke DNS Resolver (biasanya milik ISP).</li>
+        <li>Jika tidak ada di cache, resolver akan bertanya ke Root Name Server → TLD Server → Authoritative Name Server.</li>
+        <li>Resolver menerima alamat IP dan mengembalikannya ke browser.</li>
+        <li>Browser menghubungi server tujuan dan menampilkan halaman web.</li>
+      </ol>
+
+<section class="content">
+  <h2>Diagram: Alur Pendaftaran & Resolusi Domain</h2>
+  <div class="diagram-card" aria-label="Diagram alur domain">
+    <div class="diagram-step">Pemilik mendaftar domain melalui Registrar</div>
+    <div class="diagram-connector">⬇</div>
+    <div class="diagram-step">Registrar memperbarui zone/rekaman pada Authoritative DNS</div>
+    <div class="diagram-connector">⬇</div>
+    <div class="diagram-step">Data domain tersedia di TLD / Authoritative nameserver</div>
+    <div class="diagram-connector">⬇</div>
+    <div class="diagram-step important">Saat user akses domain → DNS resolution memberikan alamat IP</div>
+    <div class="diagram-connector">⬇</div>
+    <div class="diagram-step">Browser menghubungi IP server yang terdaftar</div>
+  </div>
+  <div class="diagram-caption">
+     <a href="http://icann.org/resources/pages/dns-2022-09-13-en" target="_blank">ICANN – DNS</a>
+  </div>
+</section>
+
+
+    <section class="card">
+      <h2>Komponen Penting dalam DNS</h2>
+      <table>
+        <tr>
+          <th>Komponen</th>
+          <th>Fungsi</th>
+        </tr>
+        <tr>
+          <td>Root Server</td>
+          <td>Mengetahui lokasi server TLD (.com, .org, dll).</td>
+        </tr>
+        <tr>
+          <td>TLD Server</td>
+          <td>Menyimpan data domain sesuai ekstensi (.com, .net, .id).</td>
+        </tr>
+        <tr>
+          <td>Authoritative Server</td>
+          <td>Menyimpan alamat IP sebenarnya dari domain.</td>
+        </tr>
+        <tr>
+          <td>DNS Resolver</td>
+          <td>Pencari utama yang menghubungkan browser ke server DNS lainnya.</td>
+        </tr>
+      </table>
+    </section>
+
+<section class="card">
+  <h2>Sumber Referensi</h2>
+  <ul>
+    <li>
+      <a href="https://www.techtarget.com/searchnetworking/definition/Domain-Name-System-DNS" target="_blank">
+        TechTarget — “What is the Domain Name System (DNS)?” (2025)
+      </a>
+    </li>
+    <li>
+      <a href="https://www.cloudflare.com/learning/dns/what-is-dns/" target="_blank">
+        Cloudflare Learning Center — “What is DNS and how does it work?”
+      </a>
+    </li>
+    <li>
+      <a href="https://datatracker.ietf.org/doc/html/rfc1035" target="_blank">
+        IETF RFC 1035 — “Domain Names: Implementation and Specification” (1987)
+      </a>
+    </li>
+  </ul>
+</section>
+</main>
+
+<footer>
+  <p>© 2025 Internet Works Project</p>
+</footer>
+
+</body>
+</html>

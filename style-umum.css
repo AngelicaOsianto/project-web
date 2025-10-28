@@ -1,0 +1,367 @@
+/* ======================================================
+   STYLE GLOBAL UNTUK SEMUA HALAMAN WEBSITE
+   ====================================================== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background-color: #f4f7fb;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== Header Umum ===== */
+header, .header {
+  background-color: #002b5b;
+  color: white;
+  text-align: center;
+  position: relative;
+  padding-bottom: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.header-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 3px solid #001f44;
+  filter: brightness(75%);
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.overlay h1 {
+  margin-top: 80px;
+  font-size: 2.5em;
+  font-weight: bold;
+}
+
+/* ===== Navigasi ===== */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav li {
+  display: inline-block;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 10px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background-color: rgba(255,255,255,0.2);
+}
+
+nav a.active {
+  color: #ffeb3b;
+  text-decoration: underline;
+}
+
+/* ===== Konten Utama ===== */
+.content, .container {
+  max-width: 900px;
+  margin: 30px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  margin: 15px 0 10px;
+  font-size: 26px;
+  letter-spacing: 0.5px;
+}
+
+h2, h3, h4 {
+  color: #002b5b;
+}
+
+h2 {
+  border-left: 5px solid #002b5b;
+  padding-left: 10px;
+}
+
+.content h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.content h3 {
+  margin-top: 30px;
+}
+
+ul, ol {
+  margin-left: 20px;
+}
+
+.content p, .content ul, .content ol {
+  text-align: justify;
+  line-height: 1.6;
+}
+
+/* ===== Gambar / Ilustrasi ===== */
+.illustration, .img-content {
+  width: 100%;
+  border-radius: 10px;
+  margin: 20px 0;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.img-content {
+  display: block;
+  margin: 30px auto;
+  width: 80%;
+  border: 2px solid #ccc;
+}
+
+/* ===== Tabel ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+  background-color: #fff;
+  font-size: 1em;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background-color: #002b5b;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 15px;
+}
+
+td {
+  font-size: 14px;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f7f9ff;
+}
+
+/* === STYLE UMUM TAMBAHAN UNTUK HALAMAN BROWSER === */
+.content {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+h2 {
+  color: #002b5b;
+  border-left: 6px solid #007bff;
+  padding-left: 12px;
+  margin-top: 40px;
+}
+
+h3 {
+  color: #004c91;
+  margin-top: 30px;
+}
+
+p, li {
+  line-height: 1.7;
+  color: #333;
+}
+
+ol {
+  margin-left: 20px;
+}
+
+.tabel-bersih {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-size: 0.95rem;
+}
+
+.tabel-bersih th {
+  background-color: #004c91;
+  color: white;
+  text-align: left;
+  padding: 10px;
+}
+
+.tabel-bersih td {
+  border-bottom: 1px solid #ccc;
+  padding: 10px;
+}
+
+.diagram-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(180deg, #f7faff, #eaf1ff);
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+  margin: 25px auto;
+  width: 80%;
+}
+
+.diagram-step {
+  background-color: #ffffff;
+  border: 1px solid #c8d8ff;
+  padding: 10px 18px;
+  border-radius: 10px;
+  width: 80%;
+  text-align: center;
+  font-weight: 500;
+  color: #003366;
+  transition: transform 0.2s ease;
+}
+
+.diagram-step:hover {
+  transform: translateY(-3px);
+  background-color: #f0f6ff;
+}
+
+.arrow {
+  font-size: 20px;
+  color: #007bff;
+}
+
+.caption {
+  text-align: center;
+  color: #555;
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
+
+.source a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.source a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: #002b5b;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+  font-size: 14px;
+  box-shadow: 0 -3px 8px rgba(0,0,0,0.15);
+}
+
+/* ======================================================
+   STYLE KHUSUS PER HALAMAN
+   ====================================================== */
+
+/* --- Diagram / Visual Alur (digunakan di DNS, Browser, dll) --- */
+.diagram {
+  background-color: #eef4ff;
+  border: 2px dashed #9cb6ff;
+  border-radius: 10px;
+  padding: 18px;
+  font-family: "Courier New", monospace;
+  white-space: pre-wrap;
+  overflow-x: auto;
+  color: #001f44;
+  margin: 25px 0;
+  font-size: 15px;
+  line-height: 1.4;
+  display: block;
+  max-width: 600px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.diagram::before {
+  content: "🔧 Diagram Alur";
+  display: block;
+  font-weight: bold;
+  color: #002b5b;
+  margin-bottom: 8px;
+}
+
+/* --- Figure / Caption --- */
+figure {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+figcaption {
+  font-size: 14px;
+  color: #555;
+  margin-top: 8px;
+  font-style: italic;
+}
+
+/* --- Card Box (digunakan di DNS, Domain, Hosting) --- */
+.card {
+  background-color: #ffffff;
+  padding: 20px 25px;
+  border-radius: 10px;
+  border-left: 5px solid #002b5b;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+/* --- Catatan (digunakan di HTTP/HTTPS) --- */
+.note {
+  background: #fff7d1;
+  border-left: 4px solid #ffcc00;
+  padding: 10px 15px;
+  margin: 15px 0;
+  border-radius: 6px;
+}
+
+/* --- Teks Pusat --- */
+.center-text {
+  text-align: center;
+  font-weight: bold;
+  color: #002b6f;
+  margin-top: 20px;
+}
+
+/* --- Link --- */
+a {
+  color: #003f91;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #0056cc;
+}
+
+/* --- List Tambahan --- */
+ol li, ul li {
+  margin-bottom: 8px;
+}

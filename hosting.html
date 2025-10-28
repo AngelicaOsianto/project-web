@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Definisi dan Cara Kerja Hosting</title>
+  <link rel="stylesheet" href="style-umum.css">
+</head>
+<body>
+  <header>
+    <h1>Definisi dan Cara Kerja Web Hosting</h1>
+    <img src="asset/hosting-header.jpg" alt="Header Hosting" class="header-img">
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="index.html">Internet</a></li>
+        <li><a href="http-https.html">HTTP & HTTPS</a></li>
+        <li><a href="domain.html">Domain</a></li>
+        <li><a href="hosting.html" class="active">Hosting</a></li>
+        <li><a href="dns.html">DNS</a></li>
+        <li><a href="browser.html">Browser</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="content">
+    <h2>Definisi dan Cara Kerja Web Hosting</h2>
+
+    <h3>Definisi Web Hosting</h3>
+    <p>
+      Web hosting adalah layanan yang menyimpan file dan data situs web (seperti teks, gambar, video, dan kode) pada server khusus agar bisa diakses secara online melalui Internet.
+      Ketika seseorang membuka alamat situs di browser, server hosting akan mengirimkan file situs tersebut ke perangkat pengguna sehingga halaman web bisa ditampilkan.
+      Dengan kata lain, <strong>hosting = rumah bagi website</strong>, tempat semua data disimpan dan dikelola agar selalu dapat diakses 24 jam dari mana pun.
+    </p>
+
+    <p><strong>Sumber:</strong><br>
+      Amazon Web Services (AWS). <em>“What is Web Hosting?”</em> (2025).<br>
+      <a href="https://aws.amazon.com/what-is/web-hosting/" target="_blank">
+        https://aws.amazon.com/what-is/web-hosting/
+      </a>
+    </p>
+
+    <h3>Cara Kerja Web Hosting</h3>
+    <ol>
+      <li>Website dibuat dan file-nya (HTML, CSS, gambar, video, dll) diunggah ke server hosting.</li>
+      <li>Server hosting menyimpan file dan memastikan mereka bisa diakses secara online.</li>
+      <li>Saat pengguna mengetik nama domain (misalnya <em>www.example.com</em>), DNS akan menerjemahkannya menjadi alamat IP server hosting.</li>
+      <li>Browser mengirim permintaan (HTTP/HTTPS) ke server hosting untuk meminta data halaman.</li>
+      <li>Server hosting merespons dan mengirimkan file web ke browser.</li>
+      <li>Browser menampilkan halaman situs web kepada pengguna.</li>
+    </ol>
+
+    <h3>Jenis-Jenis Web Hosting Umum</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Jenis Hosting</th>
+          <th>Penjelasan Singkat</th>
+          <th>Cocok Untuk</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Shared Hosting</td>
+          <td>Satu server digunakan oleh banyak situs web (berbagi sumber daya).</td>
+          <td>Pemula / Blog pribadi</td>
+        </tr>
+        <tr>
+          <td>VPS Hosting</td>
+          <td>Server fisik dibagi menjadi beberapa virtual server.</td>
+          <td>Website bisnis menengah</td>
+        </tr>
+        <tr>
+          <td>Dedicated Hosting</td>
+          <td>Satu server fisik hanya digunakan oleh satu pengguna.</td>
+          <td>Website perusahaan besar</td>
+        </tr>
+        <tr>
+          <td>Cloud Hosting</td>
+          <td>Data disimpan di beberapa server (cloud) untuk kecepatan dan keandalan tinggi.</td>
+          <td>Semua skala bisnis</td>
+        </tr>
+        <tr>
+          <td>Serverless Hosting (mis. AWS Amplify)</td>
+          <td>Hosting otomatis tanpa perlu kelola server manual.</td>
+          <td>Aplikasi modern & developer</td>
+        </tr>
+      </tbody>
+    </table>
+
+<section class="content">
+  <h2>Diagram: Cara Kerja Web Hosting</h2>
+  <div class="diagram-card" aria-label="Diagram alur hosting">
+    <div class="diagram-step">Developer / Pemilik buat & upload file situs (HTML/CSS/JS, media)</div>
+    <div class="diagram-connector">⬇</div>
+    <div class="diagram-step">File disimpan di Web Server / Hosting Provider</div>
+    <div class="diagram-connector">⬇</div>
+    <div class="diagram-step">Hosting menyediakan server, storage, backup, dan CDN (opsional)</div>
+    <div class="diagram-connector">⬇</div>
+    <div class="diagram-step important">Saat ada request (browser → IP) web server mengirim file kembali</div>
+    <div class="diagram-connector">⬇</div>
+    <div class="diagram-step">CDN / Load balancer (jika ada) tingkatkan performa & ketersediaan</div>
+  </div>
+  <div class="diagram-caption">
+    <a href="https://aws.amazon.com/what-is/web-hosting/" target="_blank">AWS – Web Hosting</a>
+</section>
+
+    <h3>Mengapa Web Hosting Penting?</h3>
+    <ul>
+      <li>Menjamin aksesibilitas website selama 24 jam.</li>
+      <li>Menyediakan keamanan dan backup data.</li>
+      <li>Menyediakan kecepatan dan performa tinggi.</li>
+      <li>Membebaskan pemilik situs dari pengelolaan teknis server.</li>
+    </ul>
+
+<section class="card">
+  <h2>Sumber Referensi</h2>
+  <ul>
+    <li>
+      <a href="https://aws.amazon.com/what-is/web-hosting/" target="_blank">
+        Amazon Web Services (AWS) — “What is Web Hosting?” (2025)
+      </a>
+    </li>
+    <li>
+      <a href="https://www.cloudflare.com/learning/web-hosting/what-is-web-hosting/" target="_blank">
+        Cloudflare Learning Center — “What is Web Hosting and How Does It Work?”
+      </a>
+    </li>
+  </ul>
+</section>
+</main>
+
+<footer>
+  <p>© 2025 Internet Works Project</p>
+</footer>
+</body>
+</html>

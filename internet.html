@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTTP dan HTTPS</title>
+  <link rel="stylesheet" href="style-umum.css">
+</head>
+<body>
+  <header>
+    <h1>Definisi dan Cara Kerja Internet</h1>
+    <img src="asset/internet-header.jpg" alt="Ilustrasi Internet" class="header-img">
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="internet.html" class="active">Internet</a></li>
+        <li><a href="http-https.html">HTTP & HTTPS</a></li>
+        <li><a href="domain.html">Domain</a></li>
+        <li><a href="hosting.html">Hosting</a></li>
+        <li><a href="dns.html">DNS</a></li>
+        <li><a href="browser.html">Browser</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Konten -->
+  <main class="container">
+    <section class="content">
+      <h2>Cara Kerja Internet Secara Umum</h2>
+      <p>
+        Internet adalah jaringan global dari jaringan-jaringan komputer yang saling terhubung menggunakan berbagai protokol komunikasi standar. 
+        Artinya, setiap komputer di seluruh dunia dapat saling bertukar data asalkan mengikuti aturan atau “bahasa” yang sama, misalnya TCP/IP dan HTTP.
+      </p>
+
+      <h3>Bagaimana Internet Bekerja</h3>
+      <p>Internet bekerja melalui dua konsep utama:</p>
+
+      <table>
+        <tr>
+          <th>Konsep</th>
+          <th>Penjelasan</th>
+        </tr>
+        <tr>
+          <td><strong>Packet Switching</strong> (Pemecahan Data menjadi Paket Kecil)</td>
+          <td>
+            Setiap informasi (teks, gambar, video) dipecah menjadi potongan kecil yang disebut <em>paket data</em>. 
+            Paket-paket ini dikirim melalui berbagai jalur jaringan menuju tujuan. 
+            Setelah sampai, perangkat penerima akan menyusun ulang paket-paket tersebut menjadi data utuh.
+            <br><br>
+            <strong>Contoh:</strong> Seperti patung Liberty yang dikirim dari Prancis ke AS dalam potongan-potongan kecil, lalu dirakit kembali di New York.
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Protocols</strong> (Aturan Komunikasi Standar)</td>
+          <td>
+            Agar komputer dari berbagai negara dan sistem bisa saling memahami, digunakan protokol standar seperti:
+            <ul>
+              <li><strong>IP (Internet Protocol)</strong> menentukan alamat tujuan data.</li>
+              <li><strong>TCP (Transmission Control Protocol)</strong> memastikan paket dikirim dalam urutan yang benar.</li>
+              <li><strong>HTTP/HTTPS</strong> mengirim dan menampilkan halaman web.</li>
+            </ul>
+            Tanpa protokol ini, komputer tidak akan tahu cara berkomunikasi satu sama lain.
+          </td>
+        </tr>
+      </table>
+
+      <h3>Perangkat yang Membuat Internet Bekerja</h3>
+      <ul>
+        <li><strong>Router:</strong> Mengarahkan jalur perjalanan paket data antar jaringan.</li>
+        <li><strong>Switch:</strong> Menghubungkan perangkat di dalam satu jaringan lokal (LAN).</li>
+        <li><strong>Server:</strong> Komputer khusus yang menyimpan dan melayani data atau website kepada pengguna di seluruh dunia.</li>
+      </ul>
+
+<section class="content">
+  <h2>Diagram: Gambaran Ringkas Arsitektur Internet</h2>
+  <div class="diagram-card" aria-label="Diagram arsitektur internet">
+    <div class="diagram-row">
+      <div class="diagram-step">End User (PC / Mobile)</div>
+      <div class="diagram-step">ISP / Access Network</div>
+      <div class="diagram-step">Backbone / Transit Providers</div>
+      <div class="diagram-step">Content Providers & Data Centers</div>
+    </div>
+    <div class="diagram-connector">⬇</div>
+    <div class="diagram-step important">Open standards & protocols (TCP/IP, BGP, DNS) mengatur komunikasi antar-jaringan</div>
+  </div>
+  <div class="diagram-caption">
+    <a href="https://www.internetsociety.org/internet/" target="_blank">Internet Society</a>
+  </div>
+</section>
+
+      <p>
+        Ketika kamu membuka situs seperti <em>www.cloudflare.com</em>, browser akan:
+      </p>
+      <ol>
+        <li>Melakukan DNS Query untuk mencari alamat IP website.</li>
+        <li>Membuka koneksi TCP dan menyiapkan enkripsi TLS.</li>
+        <li>Mengirim HTTP Request untuk meminta data halaman web.</li>
+        <li>Menerima HTTP Response berisi file HTML, CSS, dan JavaScript.</li>
+        <li>Browser menampilkan hasilnya di layar hanya dalam hitungan detik.</li>
+      </ol>
+
+      <h3>Sumber Referensi</h3>
+      <ul>
+        <li><a href="https://www.cloudflare.com/learning/network-layer/how-does-the-internet-work/" target="_blank">Cloudflare Learning Center — “How does the Internet work?”</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work" target="_blank">Mozilla Developer Network (MDN) — “How does the Internet work?”</a></li>
+        <li><a href="https://computer.howstuffworks.com/internet/basics/internet.htm" target="_blank">HowStuffWorks — “How Does the Internet Work?”</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Internet Works Project</p>
+  </footer>
+</body>
+</html>
